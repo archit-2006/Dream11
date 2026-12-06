@@ -2,12 +2,13 @@
   "name": "dream11-prototype",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Dream11 MERN Feature Prototype",
   "scripts": {
     "dev": "concurrently -n SERVER,CLIENT -c red,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
     "server": "npm run dev --prefix server",
     "client": "npm run dev --prefix client",
-    "build": "npm run build --prefix client"
+    "build": "npm install --prefix client && npm install --prefix server && npm run build --prefix client"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
